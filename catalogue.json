@@ -1,5 +1,16 @@
 [
   {
+    "id": "homes",
+    "name": "Homes",
+    "description": "/sethome and /home: one home per player, kept outside the world save.",
+    "version": "0.1.0",
+    "url": "https://github.com/Arborworks/homes/releases/download/v0.1.0/homes-0.1.0.jar",
+    "sha256": "3f1335a1abfd05253aa068d971847e7268fe52764508255d0c237bcc81cca36b",
+    "requires_arbor": ">=0.1.0",
+    "game_version": "26.3",
+    "source": "https://github.com/Arborworks/homes"
+  },
+  {
     "id": "dsh-link",
     "name": "dsh-link",
     "description": "Links an Arbor server to Dan's Server Hosting: live status, save signals, events, shared warps and chat across a tenant's servers (opt-in, per-player privacy).",
