@@ -20,5 +20,38 @@
     "requires_arbor": ">=0.1.0",
     "game_version": "26.3",
     "source": "https://github.com/Arborworks/dsh-link"
+  },
+  {
+    "id": "medieval-economy",
+    "name": "Medieval Economy",
+    "description": "A coinpurse per player and coins as a virtual item: /balance, /deposit, /withdraw. Port of the Medieval-Economy plugin.",
+    "version": "0.1.0",
+    "url": "https://github.com/Arborworks/medieval-economy/releases/download/v0.1.0/medieval-economy-0.1.0.jar",
+    "sha256": "9a6d0b0f37d014c5606b569d22f629c99b9571c81e5b09507ed594a4c20a453c",
+    "requires_arbor": ">=0.4.0",
+    "game_version": "26.3",
+    "source": "https://github.com/Arborworks/medieval-economy"
+  },
+  {
+    "id": "mailboxes",
+    "name": "Mailboxes",
+    "description": "/mail: persistent messages to players, online or offline, kept outside the world save. Port of the Mailboxes plugin.",
+    "version": "0.1.0",
+    "url": "https://github.com/Arborworks/mailboxes/releases/download/v0.1.0/mailboxes-0.1.0.jar",
+    "sha256": "83cc5941ec76ef8cc31ac997023f592739758cba968bb8f8242e03407555db94",
+    "requires_arbor": ">=0.4.0",
+    "game_version": "26.3",
+    "source": "https://github.com/Arborworks/mailboxes"
+  },
+  {
+    "id": "kdr",
+    "name": "KDR Tracker",
+    "description": "Counts kills and deaths: /kdr, /kdrtop and an optional sidebar. Port of the KDRTracker plugin.",
+    "version": "0.1.0",
+    "url": "https://github.com/Arborworks/kdr/releases/download/v0.1.0/kdr-0.1.0.jar",
+    "sha256": "8dd9d17449cc5d15530db4d9c506b4483e40786961ece3c2e1abfd59231401d1",
+    "requires_arbor": ">=0.4.0",
+    "game_version": "26.3",
+    "source": "https://github.com/Arborworks/kdr"
   }
 ]
