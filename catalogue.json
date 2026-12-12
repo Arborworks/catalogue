@@ -53,5 +53,16 @@
     "requires_arbor": ">=0.4.0",
     "game_version": "26.3",
     "source": "https://github.com/Arborworks/kdr"
+  },
+  {
+    "id": "pets",
+    "name": "Pets",
+    "description": "Tame mobs and keep them: /pets tame, follow, stay, lock. Port of the Wild-Pets plugin, built on pet-core.",
+    "version": "0.1.0",
+    "url": "https://github.com/Arborworks/pets/releases/download/v0.1.0/pets-0.1.0.jar",
+    "sha256": "220d05fe701c29564d8bb85ebbad16ceff9d88e2c1097711a607556ae6e14082",
+    "requires_arbor": ">=0.5.0",
+    "game_version": "26.3",
+    "source": "https://github.com/Arborworks/pets"
   }
 ]
