@@ -22,15 +22,15 @@
     "source": "https://github.com/Arborworks/dsh-link"
   },
   {
-    "id": "medieval-economy",
-    "name": "Medieval Economy",
+    "id": "economy",
+    "name": "Economy",
     "description": "A coinpurse per player and coins as a virtual item: /balance, /deposit, /withdraw. Port of the Medieval-Economy plugin.",
-    "version": "0.1.0",
-    "url": "https://github.com/Arborworks/medieval-economy/releases/download/v0.1.0/medieval-economy-0.1.0.jar",
-    "sha256": "9a6d0b0f37d014c5606b569d22f629c99b9571c81e5b09507ed594a4c20a453c",
+    "version": "0.2.0",
+    "url": "https://github.com/Arborworks/economy/releases/download/v0.2.0/economy-0.2.0.jar",
+    "sha256": "d4ef8421bf426d7cce26cad8a6d7f17d21f39e1f1e83b2b2868211f8aa65d60e",
     "requires_arbor": ">=0.4.0",
     "game_version": "26.3",
-    "source": "https://github.com/Arborworks/medieval-economy"
+    "source": "https://github.com/Arborworks/economy"
   },
   {
     "id": "mailboxes",
