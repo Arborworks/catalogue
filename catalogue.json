@@ -64,5 +64,27 @@
     "requires_arbor": ">=0.5.0",
     "game_version": "26.3",
     "source": "https://github.com/Arborworks/pets"
+  },
+  {
+    "id": "nations",
+    "name": "Nations",
+    "description": "Found a nation, invite players, claim chunks of land and hold power; a territory title and boss bar show whose land you stand in. Data kept outside the world save.",
+    "version": "0.1.0",
+    "url": "https://github.com/Arborworks/nations/releases/download/v0.1.0/nations-0.1.0.jar",
+    "sha256": "8e92a44d41482ca91072518df2ab37591eef6c9dafd44d4d515e52c58bfeba5c",
+    "requires_arbor": ">=0.6.0",
+    "game_version": "26.3",
+    "source": "https://github.com/Arborworks/nations"
+  },
+  {
+    "id": "arbor-worldmap",
+    "name": "World map",
+    "description": "Serves a live 3D map of the world to a browser; off by default, and the server policy \"worldmap\" is a kill switch.",
+    "version": "0.1.0",
+    "url": "https://github.com/Arborworks/worldmap/releases/download/v0.1.0/arbor-worldmap-0.1.0.jar",
+    "sha256": "28ecc9462a1553112d209cf4a1bab8880a13bd81a980057c0b9eb0b0557bfee2",
+    "requires_arbor": ">=0.7.0",
+    "game_version": "26.3",
+    "source": "https://github.com/Arborworks/worldmap"
   }
 ]
