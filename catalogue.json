@@ -97,5 +97,27 @@
     "requires_arbor": ">=0.8.0",
     "game_version": "26.3",
     "source": "https://github.com/Arborworks/conveyors"
+  },
+  {
+    "id": "skills",
+    "name": "Skills",
+    "description": "Nine skills that level up as players play, with bonus items for gathering and /skills commands.",
+    "version": "0.1.0",
+    "url": "https://github.com/Arborworks/skills/releases/download/v0.1.0/skills-0.1.0.jar",
+    "sha256": "c5e4bae1b6ad20bc77fe15ecaa88731f108102cff6045ca1e45c214ac07a2d32",
+    "requires_arbor": ">=0.8.0",
+    "game_version": "26.3",
+    "source": "https://github.com/Arborworks/skills"
+  },
+  {
+    "id": "roleplay",
+    "name": "Roleplay",
+    "description": "Character cards, local chat, whispers, emotes, dice and messenger birds under /rp.",
+    "version": "0.1.0",
+    "url": "https://github.com/Arborworks/roleplay/releases/download/v0.1.0/roleplay-0.1.0.jar",
+    "sha256": "81e6fa7db7cbe604a2996b202d28d850b41ea844134a3f17485587b5c2517ce1",
+    "requires_arbor": ">=0.8.0",
+    "game_version": "26.3",
+    "source": "https://github.com/Arborworks/roleplay"
   }
 ]
