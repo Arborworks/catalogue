@@ -23,9 +23,10 @@ def problems(entries, download=False):
             out.append(f"{where}: unknown field(s) {sorted(extra)}")
         if not re.fullmatch(r"[a-z0-9][a-z0-9_-]*", str(e.get("id", ""))):
             out.append(f"{where}: bad id")
-        if e.get("id") in seen:
-            out.append(f"{where}: duplicate id")
-        seen.add(e.get("id"))
+        if isinstance(e.get("id"), str):  # a list or object is unhashable, and is already reported above
+            if e["id"] in seen:
+                out.append(f"{where}: duplicate id")
+            seen.add(e["id"])
         if not re.fullmatch(r"\d+\.\d+\.\d+", str(e.get("version", ""))):
             out.append(f"{where}: version must be X.Y.Z")
         if not str(e.get("url", "")).startswith("https://") or any(c in str(e.get("url")) for c in ",| "):
@@ -49,6 +50,8 @@ def problems(entries, download=False):
                     out.append(f"{where}: arbor-mod.properties id is {ids}, not {e['id']}")
             except KeyError:
                 out.append(f"{where}: the jar has no arbor-mod.properties")
+            except Exception as exc:  # noqa: BLE001
+                out.append(f"{where}: cannot read arbor-mod.properties from the file at url: {exc}")
     return out
 
 

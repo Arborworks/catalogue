@@ -27,8 +27,13 @@ selected the mod keep the release they pinned until it is changed for them.
 
 ## Adding or updating a mod
 
-Open a pull request. `python3 scripts/validate.py` (also run by CI) checks the format, downloads each changed
-jar and checks its SHA-256 and the `id` in its `arbor-mod.properties`.
+Open a pull request. Before that, run the validator from the repository root:
+
+- `python3 scripts/validate.py` checks the format only.
+- `python3 scripts/validate.py --download` also downloads the jar of every entry whose format is valid, and
+  checks its SHA-256 and the `id` in its `arbor-mod.properties`.
+
+CI runs the validator's unit tests and then the `--download` form.
 
 ## License
 
